@@ -1,20 +1,47 @@
 # Duskbound — downloads
 
-**Duskbound** is een realistisch survival- en basisbouwspel voor Windows, gemaakt in Godot 4 door Ltgnetwork (België). Het spel is nog een **prototype** in ontwikkeling.
+**Duskbound** is een realistisch survival- en basisbouwspel voor Windows, gemaakt in Godot 4.7.2 door Ltgnetwork (België). Het spel is nog een **prototype** in ontwikkeling.
 
-Deze repo bevat alleen de Windows-builds en release-info. De broncode staat hier niet.
+Deze repo bevat alleen de Windows-builds, de launcher en de release-info. De broncode staat hier niet.
 
-## Downloaden en updaten
+**Huidige versie: v0.5.10** (UI-materiaaleffecten, grond v2 en automatische schermresolutie).
 
-1. Download **DuskboundLauncher.exe** van de [nieuwste release](https://github.com/LTGmaster/duskbound-releases/releases/latest).
-2. Zet de launcher in een eigen map, bijvoorbeeld `C:\Games\Duskbound\`.
-3. Start de launcher. Hij kijkt of er een nieuwere versie is, downloadt en installeert die in de submap `game\` en controleert de SHA256.
-4. Klik op **Spelen**.
+## Downloaden
 
-Bij een volgende versie hoef je niets opnieuw te installeren: de launcher werkt het spel zelf bij. Saves en instellingen blijven staan; die staan in `%APPDATA%\Godot\app_userdata\Duskbound Proto\`.
+[Download DuskboundLauncher.exe](https://github.com/LTGmaster/duskbound-releases/releases/latest/download/DuskboundLauncher.exe)
 
-Je kunt de zip van het spel ook rechtstreeks downloaden en uitpakken. Dan moet je bij elke nieuwe versie zelf opnieuw downloaden.
+Die link wijst altijd naar de launcher op de nieuwste release.
 
-## Controle
+1. Zet `DuskboundLauncher.exe` in een eigen map, bijvoorbeeld `C:\Games\Duskbound\`.
+2. Start de launcher. Staat het spel er nog niet, klik dan op **Installeren**. De launcher downloadt de nieuwste versie, controleert de SHA256 en zet het spel in de submap `game\`.
+3. Klik op **Spelen**. Dat start `game\DuskboundProto.exe`.
 
-Elke release bevat `SHA256SUMS` met de SHA256 van de bestanden. `latest.json` is het manifest dat de launcher leest (versie, bestand, grootte, SHA256).
+Laat `libterrain.windows.release.x86_64.dll` naast `DuskboundProto.exe` staan.
+
+## Updaten
+
+Bij een volgende versie hoef je niets opnieuw te installeren. Start de launcher: hij meldt als er een nieuwere versie op GitHub staat, en je werkt bij met **Bijwerken**. Een update vervangt de spelmap pas als de nieuwe versie volledig gedownload, gecontroleerd en uitgepakt is.
+
+Saves en instellingen blijven bij een update staan. Die staan in `%APPDATA%\Godot\app_userdata\Duskbound Proto\`.
+
+Zonder internet kun je de al geïnstalleerde versie gewoon spelen.
+
+Je kunt de zip van het spel ook rechtstreeks van de [releases](https://github.com/LTGmaster/duskbound-releases/releases) downloaden en uitpakken. Dan moet je bij elke nieuwe versie zelf opnieuw downloaden en uitpakken.
+
+## Wat staat er bij een release
+
+| Bestand | Waarvoor |
+|---|---|
+| `DuskboundLauncher.exe` | De launcher en updater |
+| `Duskbound_vXXX.zip` | De Windows-build van het spel |
+| `latest.json` | Het manifest dat de launcher leest: versie, bestand, grootte en SHA256 |
+| `SHA256SUMS` | De SHA256 van de bestanden bij die release |
+
+## Releases
+
+- [v0.5.10](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.10) — UI-materiaaleffecten, grond v2 en automatische schermresolutie
+- [v0.5.9](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.9) — karakterscherm v2
+- [v0.5.8](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.8) — hoofdmenu en menu-opzet
+- [v0.5.7](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.7) — fix opstartcrash Windows en afsluiten via het vensterkruisje
+
+De builds zijn nog niet op Windows nagetest door de studio.
