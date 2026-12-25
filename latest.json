@@ -1,11 +1,11 @@
 {
   "name": "Duskbound",
-  "version": "0.5.10",
-  "tag": "v0.5.10",
-  "asset": "Duskbound_v0510.zip",
-  "url": "https://github.com/LTGmaster/duskbound-releases/releases/download/v0.5.10/Duskbound_v0510.zip",
-  "size": 526828714,
-  "sha256": "a972f4fb6b2c417da9244f26edfa6570a52ab74b6401173b2ac02aefb3bc5bc6",
+  "version": "0.5.11",
+  "tag": "v0.5.11",
+  "asset": "Duskbound_v0511.zip",
+  "url": "https://github.com/LTGmaster/duskbound-releases/releases/download/v0.5.11/Duskbound_v0511.zip",
+  "size": 527828631,
+  "sha256": "229d1e757604329af4246d07f882a25100373831d59d09a5881ef17ed737ac40",
   "exe": "DuskboundProto.exe",
-  "published_at": "2026-12-24T23:48:11Z"
+  "published_at": "2026-12-25T15:24:20Z"
 }

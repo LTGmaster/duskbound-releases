@@ -4,7 +4,7 @@
 
 Deze repo bevat alleen de Windows-builds, de launcher en de release-info. De broncode staat hier niet.
 
-**Huidige versie: v0.5.10** (UI-materiaaleffecten, grond v2 en automatische schermresolutie).
+**Huidige versie: v0.5.11** (regen onder daken, muis in menu's, speeltest-fixes en grondkabels).
 
 ## Downloaden
 
@@ -39,6 +39,7 @@ Je kunt de zip van het spel ook rechtstreeks van de [releases](https://github.co
 
 ## Releases
 
+- [v0.5.11](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.11) — regen onder daken, muis in menu's, speeltest-fixes en grondkabels
 - [v0.5.10](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.10) — UI-materiaaleffecten, grond v2 en automatische schermresolutie
 - [v0.5.9](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.9) — karakterscherm v2
 - [v0.5.8](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.8) — hoofdmenu en menu-opzet
