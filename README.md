@@ -4,7 +4,7 @@
 
 Deze repo bevat alleen de Windows-builds, de launcher en de release-info. De broncode staat hier niet.
 
-**Huidige versie: v0.7.1** (nieuwe modellen voor kampen en auto-turret).
+**Huidige versie: v0.7.2** (unieke wereld, inventaris, bouwen en verdediging).
 
 ## Downloaden
 
@@ -39,6 +39,7 @@ Je kunt de zip van het spel ook rechtstreeks van de [releases](https://github.co
 
 ## Releases
 
+- [v0.7.2](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.7.2) — unieke wereld, inventaris, bouwen en verdediging
 - [v0.7.1](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.7.1) — nieuwe modellen voor kampen en auto-turret
 - [v0.7.0](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.7.0) — Fase 6 & 7: vijanden, kampen, raids, co-op en dedicated server
 - [v0.5.11](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.11) — regen onder daken, muis in menu's, speeltest-fixes en grondkabels
