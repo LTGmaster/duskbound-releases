@@ -4,7 +4,7 @@
 
 Deze repo bevat alleen de Windows-builds, de launcher en de release-info. De broncode staat hier niet.
 
-**Huidige versie: v0.7.3** (nieuwe interface).
+**Huidige versie: v0.7.4** (visuele verbeteringen).
 
 ## Downloaden
 
@@ -39,6 +39,7 @@ Je kunt de zip van het spel ook rechtstreeks van de [releases](https://github.co
 
 ## Releases
 
+- [v0.7.4](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.7.4) — visuele verbeteringen
 - [v0.7.3](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.7.3) — nieuwe interface
 - [v0.7.2](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.7.2) — unieke wereld, inventaris, bouwen en verdediging
 - [v0.7.1](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.7.1) — nieuwe modellen voor kampen en auto-turret
@@ -49,4 +50,4 @@ Je kunt de zip van het spel ook rechtstreeks van de [releases](https://github.co
 - [v0.5.8](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.8) — hoofdmenu en menu-opzet
 - [v0.5.7](https://github.com/LTGmaster/duskbound-releases/releases/tag/v0.5.7) — fix opstartcrash Windows en afsluiten via het vensterkruisje
 
-De builds zijn nog niet op Windows nagetest door de studio.
+Windows-test v0.7.4: ok op LTGBeast, getest: hoofdmenu v0.7.4 en netjes afsluiten.
